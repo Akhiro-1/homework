@@ -1,0 +1,11 @@
+
+
+
+.contact-body{
+    background-image: url(./tekerlek.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    min-height: 100vh;
+    background-color: pink;
+}
